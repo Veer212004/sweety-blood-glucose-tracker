@@ -1,0 +1,17 @@
+{
+  "name": "sweety-server",
+  "type": "module",
+  "scripts": {
+    "dev": "node --env-file=../.env --watch src/index.js",
+    "db:setup": "node --env-file=../.env scripts/setup.js",
+    "seed": "node --env-file=../.env scripts/seed.js",
+    "test": "node --env-file=../.env --test"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "pg": "^8.13.0"
+  },
+  "devDependencies": { "supertest": "^7.0.0" }
+}
