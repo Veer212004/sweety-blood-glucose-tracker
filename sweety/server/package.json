@@ -2,11 +2,12 @@
   "name": "sweety-server",
   "type": "module",
   "scripts": {
-    "dev": "node --env-file=../.env --watch src/index.js",
-    "db:setup": "node --env-file=../.env scripts/setup.js",
-    "seed": "node --env-file=../.env scripts/seed.js",
-    "test": "node --env-file=../.env --test"
-  },
+  "dev": "node --env-file=../.env --watch src/index.js",
+  "db:setup": "node --env-file=../.env scripts/setup.js",
+  "seed": "node --env-file=../.env scripts/seed.js",
+  "test": "node --env-file=../.env --test",
+  "start": "node src/index.js"
+},
   "dependencies": {
     "bcrypt": "^5.1.1",
     "cors": "^2.8.6",
